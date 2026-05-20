@@ -1,0 +1,90 @@
+<svg width="960" height="720" viewBox="0 0 960 720" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="抽象气质星图">
+  <defs>
+    <linearGradient id="bg" x1="62" y1="47" x2="906" y2="678" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#20222B"/>
+      <stop offset="0.43" stop-color="#26313D"/>
+      <stop offset="1" stop-color="#181A22"/>
+    </linearGradient>
+    <linearGradient id="ribbonA" x1="120" y1="112" x2="856" y2="558" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D66A7A"/>
+      <stop offset="0.52" stop-color="#BA8D2E"/>
+      <stop offset="1" stop-color="#0F6B5C"/>
+    </linearGradient>
+    <linearGradient id="ribbonB" x1="65" y1="580" x2="887" y2="180" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5272A8"/>
+      <stop offset="0.48" stop-color="#7A5FB7"/>
+      <stop offset="1" stop-color="#D18B3A"/>
+    </linearGradient>
+    <linearGradient id="ribbonC" x1="250" y1="100" x2="702" y2="654" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67A36C"/>
+      <stop offset="1" stop-color="#2E7B8F"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="22" stdDeviation="28" flood-color="#05060A" flood-opacity="0.42"/>
+    </filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3" seed="9"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 0.08"/>
+      </feComponentTransfer>
+      <feBlend mode="soft-light" in2="SourceGraphic"/>
+    </filter>
+  </defs>
+
+  <rect width="960" height="720" fill="url(#bg)"/>
+  <g opacity="0.28">
+    <path d="M-80 134H1040" stroke="#FFFDF7" stroke-width="1"/>
+    <path d="M-80 246H1040" stroke="#FFFDF7" stroke-width="1"/>
+    <path d="M-80 358H1040" stroke="#FFFDF7" stroke-width="1"/>
+    <path d="M-80 470H1040" stroke="#FFFDF7" stroke-width="1"/>
+    <path d="M-80 582H1040" stroke="#FFFDF7" stroke-width="1"/>
+    <path d="M144 -60V780" stroke="#FFFDF7" stroke-width="1"/>
+    <path d="M304 -60V780" stroke="#FFFDF7" stroke-width="1"/>
+    <path d="M464 -60V780" stroke="#FFFDF7" stroke-width="1"/>
+    <path d="M624 -60V780" stroke="#FFFDF7" stroke-width="1"/>
+    <path d="M784 -60V780" stroke="#FFFDF7" stroke-width="1"/>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <path d="M76 498C178 380 244 242 370 220C517 195 579 355 724 300C790 275 840 218 903 132" stroke="url(#ribbonA)" stroke-width="72" stroke-linecap="round" opacity="0.92"/>
+    <path d="M54 206C210 255 308 361 421 470C516 562 638 604 870 538" stroke="url(#ribbonB)" stroke-width="58" stroke-linecap="round" opacity="0.88"/>
+    <path d="M302 92C420 194 471 298 454 410C441 494 499 577 655 646" stroke="url(#ribbonC)" stroke-width="46" stroke-linecap="round" opacity="0.74"/>
+  </g>
+
+  <g opacity="0.88">
+    <path d="M182 164L209 180L182 196L155 180L182 164Z" fill="#D66A7A"/>
+    <path d="M782 162L811 179L782 196L753 179L782 162Z" fill="#D18B3A"/>
+    <path d="M254 565L283 582L254 599L225 582L254 565Z" fill="#5272A8"/>
+    <path d="M712 532L741 549L712 566L683 549L712 532Z" fill="#0F6B5C"/>
+  </g>
+
+  <g stroke="#FFFDF7" stroke-opacity="0.58" stroke-width="2">
+    <path d="M182 180C288 286 378 337 480 360C575 382 646 436 712 549"/>
+    <path d="M782 179C654 201 568 257 480 360C397 456 318 526 254 582"/>
+    <path d="M480 360C516 305 560 265 614 240"/>
+    <path d="M480 360C430 340 384 307 342 260"/>
+  </g>
+
+  <g>
+    <circle cx="182" cy="180" r="10" fill="#FFFDF7"/>
+    <circle cx="254" cy="582" r="10" fill="#FFFDF7"/>
+    <circle cx="782" cy="179" r="10" fill="#FFFDF7"/>
+    <circle cx="712" cy="549" r="10" fill="#FFFDF7"/>
+    <circle cx="480" cy="360" r="14" fill="#FFFDF7"/>
+    <circle cx="342" cy="260" r="7" fill="#FFFDF7" opacity="0.8"/>
+    <circle cx="614" cy="240" r="7" fill="#FFFDF7" opacity="0.8"/>
+    <circle cx="564" cy="467" r="7" fill="#FFFDF7" opacity="0.8"/>
+    <circle cx="396" cy="458" r="7" fill="#FFFDF7" opacity="0.8"/>
+  </g>
+
+  <g opacity="0.36">
+    <path d="M106 78L111 91L124 96L111 101L106 114L101 101L88 96L101 91L106 78Z" fill="#FFFDF7"/>
+    <path d="M866 415L872 429L887 435L872 441L866 456L860 441L845 435L860 429L866 415Z" fill="#FFFDF7"/>
+    <path d="M585 92L590 104L603 109L590 114L585 126L580 114L567 109L580 104L585 92Z" fill="#FFFDF7"/>
+    <path d="M123 642L128 654L141 659L128 664L123 676L118 664L105 659L118 654L123 642Z" fill="#FFFDF7"/>
+  </g>
+
+  <rect width="960" height="720" filter="url(#grain)" opacity="0.55"/>
+  <rect x="18" y="18" width="924" height="684" rx="24" stroke="#FFFDF7" stroke-opacity="0.16" stroke-width="2"/>
+</svg>

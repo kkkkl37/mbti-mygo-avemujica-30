@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MyGO!!!!! / Ave Mujica 气质测试</title>
+    <meta
+      name="description"
+      content="30 题低剧情门槛性格测验，看看你更像 MyGO!!!!! 或 Ave Mujica 中的哪位角色。"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="quiz-panel" aria-labelledby="pageTitle">
+        <div class="brand-row">
+          <span>MyGO!!!!! / Ave Mujica</span>
+          <span>30 题</span>
+        </div>
+
+        <header class="page-header">
+          <p class="eyebrow">低剧情门槛 · 气质匹配</p>
+          <h1 id="pageTitle">你更像哪位角色？</h1>
+          <p class="intro">
+            不考剧情，不靠冷门梗。只看你在日常选择、关系距离、压力处理和表达方式里的倾向。
+          </p>
+        </header>
+
+        <section id="quizView" class="quiz-view" aria-live="polite">
+          <div class="progress-row">
+            <span id="questionCounter">1 / 30</span>
+            <span id="answeredCounter">已答 0</span>
+          </div>
+          <div class="progress-track" aria-hidden="true">
+            <span id="progressBar"></span>
+          </div>
+          <div id="questionDots" class="question-dots" aria-label="题目导航"></div>
+
+          <div class="question-block">
+            <p id="questionMeta" class="question-meta">场景选择</p>
+            <h2 id="questionText"></h2>
+            <div id="options" class="options"></div>
+          </div>
+
+          <div class="quiz-actions">
+            <button id="prevBtn" class="ghost-btn" type="button">上一题</button>
+            <button id="nextBtn" class="primary-btn" type="button">下一题</button>
+          </div>
+          <p id="quizStatus" class="copy-status" role="status"></p>
+        </section>
+
+        <section id="resultView" class="result-view" hidden aria-live="polite">
+          <div class="result-kicker">你的结果</div>
+          <div class="result-heading">
+            <div id="resultMark" class="result-mark" aria-hidden="true"></div>
+            <div>
+              <p id="resultGroup" class="result-group"></p>
+              <h2 id="resultName"></h2>
+            </div>
+          </div>
+          <p id="resultSummary" class="result-summary"></p>
+          <div id="resultTags" class="tag-list"></div>
+
+          <div class="result-grid">
+            <section>
+              <h3>你的优势</h3>
+              <p id="resultStrength"></p>
+            </section>
+            <section>
+              <h3>压力下容易变成</h3>
+              <p id="resultStress"></p>
+            </section>
+            <section>
+              <h3>适合你的提醒</h3>
+              <p id="resultAdvice"></p>
+            </section>
+          </div>
+
+          <section class="spectrum" aria-labelledby="spectrumTitle">
+            <h3 id="spectrumTitle">相似光谱</h3>
+            <div id="scoreBars" class="score-bars"></div>
+          </section>
+
+          <div class="result-actions">
+            <button id="copyBtn" class="primary-btn" type="button">复制结果</button>
+            <button id="restartBtn" class="ghost-btn" type="button">重新测试</button>
+          </div>
+          <p id="copyStatus" class="copy-status" role="status"></p>
+        </section>
+      </section>
+
+      <aside class="visual-panel" aria-label="角色气质星图">
+        <div class="visual-stage">
+          <img src="./assets/aura-map.svg" alt="由多种颜色组成的抽象气质星图" />
+          <div class="visual-caption">
+            <span>十种气质</span>
+            <strong>同一张星图里的不同坐标</strong>
+          </div>
+        </div>
+        <div id="characterStrip" class="character-strip"></div>
+      </aside>
+    </main>
+
+    <footer class="site-footer">
+      非官方粉丝向娱乐测验。结果只代表本次问卷倾向，不代表官方设定或心理学诊断。
+    </footer>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
